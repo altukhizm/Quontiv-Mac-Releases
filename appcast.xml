@@ -3,6 +3,30 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <item>
+      <title>Quontiv 0.2.0 (4)</title>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <pubDate>Mon, 30 Nov 2026 19:02:18 +0000</pubDate>
+      <description>&lt;pre&gt;Quontiv 0.2.0 (build 4)
+
+- Choose where Quontiv keeps your data. On first launch: create a new library in a folder
+  you choose, open an existing library, or restore a backup into a folder you choose.
+- Settings &amp;gt; Data shows the library in use and lets you open another library or create a
+  new one. The current library is never moved or deleted.
+- Cloud-synced folders (iCloud Drive, pCloud, Dropbox) are allowed after a warning.
+
+Quontiv 0.2.0 (الإصدار 4)
+
+- اختر أين يحفظ Quontiv بياناتك. عند أول تشغيل: أنشئ مكتبة جديدة في مجلد تختاره، أو افتح
+  مكتبة موجودة، أو استعد نسخة احتياطية إلى مجلد تختاره.
+- تعرض الإعدادات &amp;gt; البيانات المكتبة المستخدمة، وتتيح فتح مكتبة أخرى أو إنشاء مكتبة جديدة،
+  دون نقل المكتبة الحالية أو حذفها.
+- يُسمح بالمجلدات المتزامنة سحابيًا (iCloud Drive وpCloud وDropbox) بعد تنبيه.
+&lt;/pre&gt;</description>
+      <enclosure url="https://github.com/altukhizm/Quontiv-Mac-Releases/releases/download/v0.2.0-4/Quontiv-0.2.0-4.zip" type="application/octet-stream" sparkle:edSignature="0RB+1GaDVitO5JTBqQglFy0DwVbGKtw9ktfwudvxyqguWIsjrwd59khVrF9UiFx5Jq8KVYUaRPmPfiX3z5KBAA==" length="11357515"></enclosure>
+    </item>
+    <item>
       <title>Quontiv 0.1.0 (3)</title>
       <sparkle:version>3</sparkle:version>
       <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
@@ -29,6 +53,6 @@ Quontiv 0.1.0 (الإصدار 3)
     <description>Signed Quontiv Mac updates</description>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: +1QKJGQ7IJyNLKlqFaLu4ThQYKdTDqNYgechJy3+3xwx+A1v2wkzFdxz9azUddYwdJFhXW9OU6YZNJ3lG/2gBQ==
-length: 2174
+edSignature: axMrKnV32GRKjAAOQrrxUFva7Bu7PPRea5EsEPtPg9lCceSqzFwnXvtYb5hyR3LJb0k2wYbArSG/8nLZ2H79Aw==
+length: 3907
 -->
