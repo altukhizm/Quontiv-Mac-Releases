@@ -3,6 +3,28 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <item>
+      <title>Quontiv 0.2.1 (5)</title>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <pubDate>Mon, 30 Nov 2026 23:04:55 +0000</pubDate>
+      <description>&lt;pre&gt;Quontiv 0.2.1 (build 5)
+
+- PDFs are no longer saved inside your library automatically. Issuing a quotation or
+  invoice keeps its exact content; preview builds the PDF when you open it, and a PDF
+  file is created only when you export it and choose where to save it.
+- Settings &amp;gt; Data: the library location is now a regular section of the page, without
+  the large empty area.
+
+Quontiv 0.2.1 (الإصدار 5)
+
+- لم تعد ملفات PDF تُحفظ داخل مكتبتك تلقائيًا. عند إصدار عرض سعر أو فاتورة يُحفظ محتواها كما
+  هو، وتُنشأ المعاينة عند فتحها، ولا يُنشأ ملف PDF إلا عند التصدير واختيارك مكان الحفظ.
+- الإعدادات &amp;gt; البيانات: أصبح موقع المكتبة قسمًا عاديًا في الصفحة بدون المساحة الفارغة الكبيرة.
+&lt;/pre&gt;</description>
+      <enclosure url="https://github.com/altukhizm/Quontiv-Mac-Releases/releases/download/v0.2.1-5/Quontiv-0.2.1-5.zip" type="application/octet-stream" sparkle:edSignature="/7z/YQeZ9pxh7TTKfhy9Xn08tCxuUAPzdloZ3ib0cuOntQdlpucNlEQOrhgctFYSVLVV4CgjGMn9d+Pnbs5KBw==" length="11352850"></enclosure>
+    </item>
+    <item>
       <title>Quontiv 0.2.0 (4)</title>
       <sparkle:version>4</sparkle:version>
       <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
@@ -53,6 +75,6 @@ Quontiv 0.1.0 (الإصدار 3)
     <description>Signed Quontiv Mac updates</description>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: axMrKnV32GRKjAAOQrrxUFva7Bu7PPRea5EsEPtPg9lCceSqzFwnXvtYb5hyR3LJb0k2wYbArSG/8nLZ2H79Aw==
-length: 3907
+edSignature: M9ib8mqUnit58hTm3lZ10zHZVyS4WcsEzjg5N0p8b61ngUY8Minkb+CaC+2pM5Kj3a33MpbxanGVESIt3pRFCQ==
+length: 5478
 -->
