@@ -3,6 +3,32 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <item>
+      <title>Quontiv 0.2.2 (6)</title>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <pubDate>Mon, 30 Nov 2026 23:39:22 +0000</pubDate>
+      <description>&lt;pre&gt;Quontiv 0.2.2 (build 6)
+
+- Quotations can be set to any outcome from the start: a draft can be marked accepted or
+  declined right away, and an expired quotation can still be accepted or declined.
+- PDF is the first button in the quotation and invoice toolbar, with its name, so Preview,
+  Export PDF and Print are always visible. Receipts: &amp;quot;Preview and Export Receipt PDF&amp;quot;.
+- The Save button appears only on drafts (issued documents have nothing to save).
+- A version sent before returning to draft can still be previewed as a PDF.
+
+Quontiv 0.2.2 (الإصدار 6)
+
+- يمكن تحديد نتيجة عرض السعر من البداية: تحديد المسودة كمقبولة أو مرفوضة مباشرة، ويمكن قبول
+  عرض السعر المنتهي الصلاحية أو رفضه.
+- زر PDF أول أزرار شريط عرض السعر والفاتورة وباسمه، فتظهر المعاينة وتصدير PDF والطباعة دائمًا.
+  وفي السندات: &amp;quot;معاينة السند وتصديره PDF&amp;quot;.
+- زر الحفظ يظهر في المسودات فقط (المستند الصادر لا يحتاج حفظًا).
+- يمكن معاينة PDF النسخة المرسلة قبل إعادة عرض السعر إلى مسودة.
+&lt;/pre&gt;</description>
+      <enclosure url="https://github.com/altukhizm/Quontiv-Mac-Releases/releases/download/v0.2.2-6/Quontiv-0.2.2-6.zip" type="application/octet-stream" sparkle:edSignature="D2ZNztt0rBi8APXRKqnjg9jirTyW0Cts6fguB2TfImE6Uf2XkQ+sY4nrZFF8xr6wPBC8sFS4h7kBl5h0EtHsDw==" length="11364276"></enclosure>
+    </item>
+    <item>
       <title>Quontiv 0.2.1 (5)</title>
       <sparkle:version>5</sparkle:version>
       <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
@@ -75,6 +101,6 @@ Quontiv 0.1.0 (الإصدار 3)
     <description>Signed Quontiv Mac updates</description>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: M9ib8mqUnit58hTm3lZ10zHZVyS4WcsEzjg5N0p8b61ngUY8Minkb+CaC+2pM5Kj3a33MpbxanGVESIt3pRFCQ==
-length: 5478
+edSignature: iBwiGPhTUOraT+FY1FuCxeE8j3i3d0C0FNTbYI59Wtjsrq32ofCWnL7KnIvY57cD4aUtRjBQZCGwo51tJjzKBA==
+length: 7433
 -->
