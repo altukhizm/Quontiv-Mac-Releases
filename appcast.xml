@@ -3,6 +3,38 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <item>
+      <title>Quontiv 0.2.3 (7)</title>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>0.2.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <pubDate>Wed, 02 Dec 2026 03:25:50 +0000</pubDate>
+      <description>&lt;pre&gt;Quontiv 0.2.3 (build 7)
+
+- Expenses can be linked to a quotation or invoice. The form lists documents with their
+  type, number, customer, date, total and status, searchable by number or customer.
+  Linking sets the expense&amp;#x27;s customer to the document&amp;#x27;s; the link never changes amounts.
+- The expense list shows the linked document, finds expenses by document number, and the
+  CSV export includes the document type and number.
+- The dashboard remembers the chosen period (for example This Year) after the app is closed.
+- Clicking a row in a long list no longer scrolls the list (rows stopped jumping as if re-sorted).
+- Settings: General is now part of Appearance.
+- A refreshed dashboard and workspace look, and quotation events in the activity feed.
+
+Quontiv 0.2.3 (الإصدار 7)
+
+- يمكن ربط المصروف بعرض سعر أو فاتورة. يعرض النموذج المستندات بنوعها ورقمها وعميلها وتاريخها
+  ومبلغها وحالتها، مع البحث بالرقم أو اسم العميل. الربط يضبط عميل المصروف على عميل المستند، ولا
+  يغيّر أي مبلغ.
+- قائمة المصروفات تعرض المستند المرتبط، والبحث يجد المصروف برقم المستند، وملف CSV يشمل نوع
+  المستند ورقمه.
+- لوحة المعلومات تتذكر الفترة المختارة (مثل هذه السنة) بعد إغلاق التطبيق.
+- الضغط على صف في قائمة طويلة لم يعد يحرّك القائمة (توقف قفز الصفوف كأنها أعيد ترتيبها).
+- الإعدادات: صفحة &amp;quot;عام&amp;quot; صارت ضمن &amp;quot;المظهر&amp;quot;.
+- مظهر محدّث للوحة المعلومات ومساحة العمل، وأحداث عروض الأسعار في سجل النشاط.
+&lt;/pre&gt;</description>
+      <enclosure url="https://github.com/altukhizm/Quontiv-Mac-Releases/releases/download/v0.2.3-7/Quontiv-0.2.3-7.zip" type="application/octet-stream" sparkle:edSignature="co9ZmoOjjKVd8MItOlwQgmidYgbgHmRTsT4zC4Lbq0gW0V1BbEGnkJA9OoU1GCel0VnQ7rhBG/gArW/mquULDg==" length="11479232"></enclosure>
+    </item>
+    <item>
       <title>Quontiv 0.2.2 (6)</title>
       <sparkle:version>6</sparkle:version>
       <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
@@ -101,6 +133,6 @@ Quontiv 0.1.0 (الإصدار 3)
     <description>Signed Quontiv Mac updates</description>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: iBwiGPhTUOraT+FY1FuCxeE8j3i3d0C0FNTbYI59Wtjsrq32ofCWnL7KnIvY57cD4aUtRjBQZCGwo51tJjzKBA==
-length: 7433
+edSignature: SINRR9DXxuLyQXRI0gILrO4SK9BokxdzYUXuR4PP1gj/D6/NScQZXlg4XxF8eE/r3brvJI/iCwjsmx3ciYOUDA==
+length: 9995
 -->
