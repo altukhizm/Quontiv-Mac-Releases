@@ -3,6 +3,32 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <item>
+      <title>Quontiv 0.2.4 (8)</title>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>0.2.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <pubDate>Wed, 02 Dec 2026 05:30:46 +0000</pubDate>
+      <description>&lt;pre&gt;Quontiv 0.2.4 (build 8)
+
+- Buttons in sheets (expense categories, expense, customer, catalog, payment) now respond
+  where they are drawn. With a mouse attached, the scroll bar on the right-to-left side
+  shifted clicks to the left of small buttons.
+- Expense categories: rename, hide or show, and delete are buttons on each row instead of
+  a small &amp;quot;…&amp;quot; menu.
+- Sheets fit shorter screens and scroll inside instead of running off the bottom.
+
+Quontiv 0.2.4 (الإصدار 8)
+
+- الأزرار في النوافذ المنبثقة (تصنيفات المصروفات، المصروف، العميل، الكتالوج، الدفعة) تستجيب
+  الآن في مكانها. مع الماوس كان شريط التمرير في جهة اليمين-لليسار يزيح النقر إلى يسار الأزرار
+  الصغيرة.
+- تصنيفات المصروفات: إعادة التسمية والإخفاء أو الإظهار والحذف أزرار على كل صف بدل قائمة &amp;quot;…&amp;quot;
+  الصغيرة.
+- النوافذ المنبثقة تتسع للشاشات الأقصر وتتمرر من الداخل بدل أن تُقص من الأسفل.
+&lt;/pre&gt;</description>
+      <enclosure url="https://github.com/altukhizm/Quontiv-Mac-Releases/releases/download/v0.2.4-8/Quontiv-0.2.4-8.zip" type="application/octet-stream" sparkle:edSignature="Gr8O/YwkPZUaoIUHhg+brzCdfkY81Nc1+mcLOU6W8rnygx6cDL/0vWmSLNWX+ldMn3uM2uxQYrf8yFrC772kCg==" length="11479932"></enclosure>
+    </item>
+    <item>
       <title>Quontiv 0.2.3 (7)</title>
       <sparkle:version>7</sparkle:version>
       <sparkle:shortVersionString>0.2.3</sparkle:shortVersionString>
@@ -133,6 +159,6 @@ Quontiv 0.1.0 (الإصدار 3)
     <description>Signed Quontiv Mac updates</description>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: SINRR9DXxuLyQXRI0gILrO4SK9BokxdzYUXuR4PP1gj/D6/NScQZXlg4XxF8eE/r3brvJI/iCwjsmx3ciYOUDA==
-length: 9995
+edSignature: FKEG06EC/bQpet2bW+4GBgo/rtSy6Z80WUwHbfuspCaA0Uedrqv5wosTflL9dDtKjPImpGj/yL3nclHe86ttBw==
+length: 11846
 -->
