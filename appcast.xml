@@ -3,6 +3,30 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <item>
+      <title>Quontiv 0.2.5 (9)</title>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>0.2.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <pubDate>Sun, 06 Dec 2026 19:19:48 +0000</pubDate>
+      <description>&lt;pre&gt;Quontiv 0.2.5 (build 9)
+
+- Backups no longer get stuck on a missing PDF. If a quotation&amp;#x27;s or invoice&amp;#x27;s original PDF
+  file was removed or changed outside the app, the backup stops as before, and Settings &amp;gt;
+  Data then shows how many documents are affected with a Repair button. After you confirm,
+  those documents build their PDF from their saved details, like every document issued
+  since 0.2.1, and the backup can complete. No document details change and no file is
+  deleted.
+
+Quontiv 0.2.5 (الإصدار 9)
+
+- لم تعد النسخة الاحتياطية تتوقف بسبب ملف PDF مفقود. إذا حُذف ملف PDF الأصلي لعرض سعر أو
+  فاتورة أو تغيّر خارج التطبيق، تتوقف النسخة كما كانت، ثم تعرض الإعدادات &amp;gt; البيانات عدد المستندات
+  المتأثرة مع زر إصلاح. بعد التأكيد يُنشأ ملف PDF لهذه المستندات من بياناتها المحفوظة، مثل كل
+  مستند صدر منذ الإصدار 0.2.1، وتكتمل النسخة الاحتياطية. لا تتغير بيانات أي مستند ولا يُحذف أي ملف.
+&lt;/pre&gt;</description>
+      <enclosure url="https://github.com/altukhizm/Quontiv-Mac-Releases/releases/download/v0.2.5-9/Quontiv-0.2.5-9.zip" type="application/octet-stream" sparkle:edSignature="8TaFhb2PBpTRss9ZiZpOkN+IAZDDWcmV2iAp9Q4LS+lZbWumwQjEjyxRPMp3Oso3owkhAgUtl6g6v4m3AXEIDA==" length="11500556"></enclosure>
+    </item>
+    <item>
       <title>Quontiv 0.2.4 (8)</title>
       <sparkle:version>8</sparkle:version>
       <sparkle:shortVersionString>0.2.4</sparkle:shortVersionString>
@@ -159,6 +183,6 @@ Quontiv 0.1.0 (الإصدار 3)
     <description>Signed Quontiv Mac updates</description>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: FKEG06EC/bQpet2bW+4GBgo/rtSy6Z80WUwHbfuspCaA0Uedrqv5wosTflL9dDtKjPImpGj/yL3nclHe86ttBw==
-length: 11846
+edSignature: ZB+ifKbbmqd5gi2OdyG7F68OpSq4Yg2dboLBV38BS64jEBZAVpBFdUK/plf0k35zbq3zvUdTkjTiXhaiim94AA==
+length: 13719
 -->
