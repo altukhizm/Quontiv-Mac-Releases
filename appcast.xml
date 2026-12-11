@@ -3,6 +3,48 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <item>
+      <title>Quontiv 0.2.6 (10)</title>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>0.2.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <pubDate>Fri, 11 Dec 2026 00:14:26 +0000</pubDate>
+      <description>&lt;pre&gt;Quontiv 0.2.6 (build 10)
+
+- Fixed: in a small window, choosing Customers, Products &amp;amp; services, Letters or Expenses
+  could slide the whole window up under the toolbar, hiding the logo and the page title.
+  The sidebar and pages now stay in place at every window size.
+- Overview: four headline figures (net cash flow, received, expenses, outstanding). Invoices
+  still owed are marked Unpaid, Partially Paid or Overdue in the Invoices card instead of a
+  separate card. The cash-flow chart is now at the end of the page; hover over it to see a
+  period&amp;#x27;s exact received, spent and net amounts.
+- Financial Summary redesigned in a clean, flat style: headline figures, received versus
+  spent, cash flow beside what customers owe, the sales pipeline and expenses by category.
+- Smoother, quieter motion throughout (selection, panels, badges, changing numbers), turned
+  down to simple fades when Reduce Motion is on. Warmer surfaces, clearer borders with
+  Increase Contrast, and friendlier empty pages with a button to add the first record.
+- Dates now read as day/month/year (for example 11/12/2026). Status tabs with no records are
+  hidden, and the sidebar no longer shows zero counts.
+
+Quontiv 0.2.6 (الإصدار 10)
+
+- إصلاح: في النافذة الصغيرة كان اختيار العملاء أو المنتجات والخدمات أو الخطابات أو المصروفات
+  يرفع محتوى النافذة كله تحت شريط الأدوات فيختفي الشعار وعنوان الصفحة. يبقى الشريط الجانبي
+  والصفحات في مكانها الآن بأي حجم للنافذة.
+- نظرة عامة: أربعة أرقام رئيسية (صافي التدفق النقدي، الإيرادات المستلمة، المصروفات، المستحقات).
+  تظهر الفواتير التي لها مستحقات بعلامة غير مدفوعة أو مدفوعة جزئيا أو متأخرة في بطاقة الفواتير
+  بدل بطاقة منفصلة. صار الرسم البياني للتدفق النقدي في آخر الصفحة، ومرور المؤشر عليه يعرض المستلم
+  والمصروف والصافي لكل فترة بدقة.
+- تصميم جديد للملخص المالي بأسلوب بسيط ومسطح: الأرقام الرئيسية، المستلم مقابل المصروف، التدفق
+  النقدي بجانب مستحقات العملاء، مسار المبيعات، والمصروفات حسب التصنيف.
+- حركة أنعم وأهدأ في التطبيق (التحديد، اللوحات، الشارات، الأرقام المتغيرة)، وتصبح تلاشيا بسيطا
+  عند تفعيل تقليل الحركة. ألوان أدفأ، وحدود أوضح مع زيادة التباين، وصفحات فارغة أوضح مع زر لإضافة
+  أول سجل.
+- تظهر التواريخ بصيغة يوم/شهر/سنة (مثل 11/12/2026). تُخفى تبويبات الحالة التي ليس فيها سجلات،
+  ولم يعد الشريط الجانبي يعرض الأعداد الصفرية.
+&lt;/pre&gt;</description>
+      <enclosure url="https://github.com/altukhizm/Quontiv-Mac-Releases/releases/download/v0.2.6-10/Quontiv-0.2.6-10.zip" type="application/octet-stream" sparkle:edSignature="ianpm+pi2C/4IvLXTk0lURZoH8nsUyB6xW2lhfxoGCsANvcKx+KeiSSYwg7NCmGFwDzORXDYj34UJMz8CothBw==" length="11471018"></enclosure>
+    </item>
+    <item>
       <title>Quontiv 0.2.5 (9)</title>
       <sparkle:version>9</sparkle:version>
       <sparkle:shortVersionString>0.2.5</sparkle:shortVersionString>
@@ -183,6 +225,6 @@ Quontiv 0.1.0 (الإصدار 3)
     <description>Signed Quontiv Mac updates</description>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ZB+ifKbbmqd5gi2OdyG7F68OpSq4Yg2dboLBV38BS64jEBZAVpBFdUK/plf0k35zbq3zvUdTkjTiXhaiim94AA==
-length: 13719
+edSignature: 4P73z5WnHvYgbNz5vlBuf4bfLHNSe2eL8UjbkR970EhLopATMQdGBeDDUmeiLh1qjAFXuJkdfzQRS2qA/1BPCA==
+length: 17523
 -->
