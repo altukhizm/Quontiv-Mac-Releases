@@ -3,6 +3,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <item>
+      <title>Quontiv 0.2.8 (12)</title>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>0.2.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <pubDate>Wed, 23 Dec 2026 18:02:52 +0000</pubDate>
+      <description>&lt;pre&gt;Quontiv 0.2.8 (build 12)
+
+- Fixed: on the Overview, the Quotations and Invoices cards could say &amp;quot;No recent activity&amp;quot;
+  after many payments or expenses were recorded, although there were recent quotations and
+  invoices. Each card now always shows its own latest records.
+
+Quontiv 0.2.8 (الإصدار 12)
+
+- إصلاح: في صفحة نظرة عامة كانت بطاقتا عروض الأسعار والفواتير قد تعرضان &amp;quot;لا توجد حركات حديثة&amp;quot;
+  بعد تسجيل عدد كبير من المدفوعات أو المصروفات، مع وجود عروض أسعار وفواتير حديثة. تعرض كل بطاقة
+  الآن أحدث سجلاتها دائما.
+&lt;/pre&gt;</description>
+      <enclosure url="https://github.com/altukhizm/Quontiv-Mac-Releases/releases/download/v0.2.8-12/Quontiv-0.2.8-12.zip" type="application/octet-stream" sparkle:edSignature="TSK+RlxLTY6jNRS4dwnLdvZWYFC093e4JP/g3utiPoRfrGaYJDINIQhJ5IfMWIEM0I9/VV9jIEFzTW4lV0sKAw==" length="11660356"></enclosure>
+    </item>
+    <item>
       <title>Quontiv 0.2.7 (11)</title>
       <sparkle:version>11</sparkle:version>
       <sparkle:shortVersionString>0.2.7</sparkle:shortVersionString>
@@ -268,6 +288,6 @@ Quontiv 0.1.0 (الإصدار 3)
     <description>Signed Quontiv Mac updates</description>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 1IIlsttHR2Ef5Wgwqxbr/ms7rARSty+cqIkARmgzJg0AR1koIlfdC037DCH6iNCuHSPyT3Nrr1R3zZLwyBRTBw==
-length: 21072
+edSignature: PEPknHC1KUaSPztd2FmuSusJ3IMH6bBBjV2xCebrUO7zPQwxPbwY/LyydO5/ay6UPv0xzMIlmgXYqxtrBfyzDA==
+length: 22461
 -->
