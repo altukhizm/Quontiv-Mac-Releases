@@ -3,6 +3,35 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <item>
+      <title>Quontiv 1.0.0 (13)</title>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <pubDate>Wed, 23 Dec 2026 21:45:17 +0000</pubDate>
+      <description>&lt;pre&gt;Quontiv 1.0.0 (build 13)
+
+- New: Quontiv now uses a license key. Enter it in Settings &amp;gt; License, where you can also
+  buy one or deactivate a Mac to use the key on another.
+- Without a key, new quotations, invoices and letters cannot be created. Your existing
+  documents stay available to view, edit and export, and payments, expenses and backups
+  keep working.
+- Quontiv still works offline. It checks the license once a day when connected.
+- New: a guided setup for new users: license, storage, business details, logo and colors,
+  and payment details. Open it again from Settings &amp;gt; About.
+
+Quontiv 1.0.0 (الإصدار 13)
+
+- جديد: يستخدم Quontiv الآن مفتاح ترخيص. أدخله من الإعدادات &amp;gt; الترخيص، ومنها تقدر أيضا تشتري
+  مفتاحا أو تلغي تفعيل جهاز لتستخدم المفتاح على جهاز آخر.
+- بدون مفتاح لا يمكن إنشاء عروض أسعار أو فواتير أو خطابات جديدة. تبقى مستنداتك الحالية متاحة
+  للعرض والتعديل والتصدير، وتستمر المدفوعات والمصروفات والنسخ الاحتياطي في العمل.
+- يستمر Quontiv في العمل بدون إنترنت، ويتحقق من الترخيص مرة في اليوم عند توفر الاتصال.
+- جديد: إعداد موجّه للمستخدم الجديد: الترخيص ومكان الحفظ وبيانات المنشأة والشعار والألوان
+  وبيانات الدفع. تقدر تفتحه مرة أخرى من الإعدادات &amp;gt; حول كونتيف.
+&lt;/pre&gt;</description>
+      <enclosure url="https://github.com/altukhizm/Quontiv-Mac-Releases/releases/download/v1.0.0-13/Quontiv-1.0.0-13.zip" type="application/octet-stream" sparkle:edSignature="XftfEJnViO6ULYO4LCAY5MnB3tX+fa+xI5UMPSwMe0h4GMartJNmaqgrg6Un407t8zeK0ajl7VC0TcgJjLKQBA==" length="11883812"></enclosure>
+    </item>
+    <item>
       <title>Quontiv 0.2.8 (12)</title>
       <sparkle:version>12</sparkle:version>
       <sparkle:shortVersionString>0.2.8</sparkle:shortVersionString>
@@ -288,6 +317,6 @@ Quontiv 0.1.0 (الإصدار 3)
     <description>Signed Quontiv Mac updates</description>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: PEPknHC1KUaSPztd2FmuSusJ3IMH6bBBjV2xCebrUO7zPQwxPbwY/LyydO5/ay6UPv0xzMIlmgXYqxtrBfyzDA==
-length: 22461
+edSignature: dRcX6R/l1zhTt1wDeWSebh6pQp7G7LiYih027SsqLUHEpIumym43DP6WxZh3ukcgeF8uK1DHyVcKMPBXqGvHDQ==
+length: 24784
 -->
