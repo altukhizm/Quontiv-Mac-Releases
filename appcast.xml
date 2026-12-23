@@ -3,6 +3,49 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <item>
+      <title>Quontiv 0.2.7 (11)</title>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>0.2.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <pubDate>Wed, 23 Dec 2026 15:24:36 +0000</pubDate>
+      <description>&lt;pre&gt;Quontiv 0.2.7 (build 11)
+
+- Fixed: importing a font in Settings ▸ Fonts could fail with &amp;quot;The font file is not
+  valid&amp;quot; although the file was fine. Fonts whose outlines do not match their extension
+  (common in Arabic fonts) and fonts already installed on the Mac now import.
+- New window design: the sidebar and toolbar sit on the window frame, and each page is a
+  rounded card. Sidebar, back and forward buttons sit beside the window controls, with the
+  section search in the middle of the window bar.
+- Each page&amp;#x27;s search is now in its header. Letter, document and template editors have
+  their own bar on the page instead of buttons in the title bar.
+- Faster page switches, with a quick fade instead of a slide.
+- Create and edit windows are cleaner: fields sit directly on the window instead of inside
+  boxes.
+- Settings ▸ Social accounts shows each network&amp;#x27;s logo. Adding a term in Settings ▸ Terms &amp;amp;
+  conditions puts the cursor straight in the new term.
+- Fixed: choosing a default template in Settings ▸ Templates and in Settings ▸ Documents no
+  longer conflicts. The two share one setting.
+
+Quontiv 0.2.7 (الإصدار 11)
+
+- إصلاح: كان استيراد خط في الإعدادات ▸ الخطوط قد يفشل برسالة &amp;quot;ملف الخط غير صالح&amp;quot; مع أن
+  الملف سليم. صارت الخطوط التي لا يطابق نوع رسمها امتداد الملف (وهذا شائع في الخطوط العربية)
+  والخطوط المثبتة على الجهاز تُستورد بلا مشكلة.
+- تصميم جديد للنافذة: الشريط الجانبي وشريط الأدوات على إطار النافذة، وكل صفحة بطاقة بزوايا
+  دائرية. أزرار الشريط الجانبي والرجوع والتقدم بجانب أزرار النافذة، والبحث في الأقسام في وسط
+  شريط النافذة.
+- صار البحث في كل صفحة داخل رأسها. ولمحررات الخطابات والمستندات والقوالب شريط خاص بها على الصفحة
+  بدل الأزرار في شريط العنوان.
+- التنقل بين الصفحات أسرع، بتلاش سريع بدل الانزلاق.
+- نوافذ الإنشاء والتعديل أبسط: الحقول على النافذة مباشرة بدل الصناديق.
+- تعرض الإعدادات ▸ حسابات التواصل شعار كل منصة. وإضافة شرط في الإعدادات ▸ الشروط والأحكام تضع
+  المؤشر في الشرط الجديد مباشرة.
+- إصلاح: لم يعد اختيار القالب الافتراضي في الإعدادات ▸ القوالب وفي الإعدادات ▸ المستندات
+  يتعارض، فكلاهما يستخدم الإعداد نفسه.
+&lt;/pre&gt;</description>
+      <enclosure url="https://github.com/altukhizm/Quontiv-Mac-Releases/releases/download/v0.2.7-11/Quontiv-0.2.7-11.zip" type="application/octet-stream" sparkle:edSignature="NEW2gJdFYUXkCRtk0bUMrZerGNhzdt365QpFTx+XmYIZQvziitEl7osXWKqFZXWdGQPPyYKq67dqw4KAeD/1Cw==" length="11659927"></enclosure>
+    </item>
+    <item>
       <title>Quontiv 0.2.6 (10)</title>
       <sparkle:version>10</sparkle:version>
       <sparkle:shortVersionString>0.2.6</sparkle:shortVersionString>
@@ -225,6 +268,6 @@ Quontiv 0.1.0 (الإصدار 3)
     <description>Signed Quontiv Mac updates</description>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 4P73z5WnHvYgbNz5vlBuf4bfLHNSe2eL8UjbkR970EhLopATMQdGBeDDUmeiLh1qjAFXuJkdfzQRS2qA/1BPCA==
-length: 17523
+edSignature: 1IIlsttHR2Ef5Wgwqxbr/ms7rARSty+cqIkARmgzJg0AR1koIlfdC037DCH6iNCuHSPyT3Nrr1R3zZLwyBRTBw==
+length: 21072
 -->
