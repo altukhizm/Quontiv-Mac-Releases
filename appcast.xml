@@ -3,6 +3,36 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <item>
+      <title>Quontiv 1.1.0 (14)</title>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <pubDate>Thu, 24 Dec 2026 16:14:03 +0000</pubDate>
+      <description>&lt;pre&gt;Quontiv 1.1.0 (build 14)
+
+- New: choose the app&amp;#x27;s primary color in Settings &amp;gt; Appearance: automatic, or one of eight
+  colors. Text on buttons and selections stays readable in light and dark mode.
+- New: three letterhead templates: Quiet, Side and Card.
+- New: send a problem, suggestion or question from Settings &amp;gt; Feedback. Nothing is sent until
+  you press Send, and you can view the diagnostics or leave them out.
+- New: a &amp;quot;+&amp;quot; button on the Overview creates a quotation, invoice, customer, letter or expense.
+- Improved: a lighter light mode, tidier forms and one menu style for choices.
+- Improved: Financial Summary uses the full width of the page.
+
+Quontiv 1.1.0 (الإصدار 14)
+
+- جديد: اختر اللون الأساسي للتطبيق من الإعدادات &amp;gt; المظهر: تلقائي أو واحد من ثمانية ألوان. يبقى
+  النص على الأزرار والتحديد واضحا في الوضعين الفاتح والداكن.
+- جديد: ثلاثة قوالب للخطابات: هادئ وجانبي وبطاقة.
+- جديد: أرسل مشكلة أو اقتراحا أو سؤالا من الإعدادات &amp;gt; الملاحظات والدعم. لا يُرسل أي شيء قبل الضغط
+  على إرسال، وتقدر تعرض معلومات التشخيص أو تستبعدها.
+- جديد: زر &amp;quot;+&amp;quot; في صفحة نظرة عامة لإنشاء عرض سعر أو فاتورة أو عميل أو خطاب أو مصروف.
+- تحسين: وضع فاتح أخف، ونماذج أكثر ترتيبا، وشكل موحد لقوائم الاختيار.
+- تحسين: الملخص المالي يستخدم عرض الصفحة كاملا.
+&lt;/pre&gt;</description>
+      <enclosure url="https://github.com/altukhizm/Quontiv-Mac-Releases/releases/download/v1.1.0-14/Quontiv-1.1.0-14.zip" type="application/octet-stream" sparkle:edSignature="9VoKpUuhBSw6irnhTJ26byhf6zHJx1Wc4oH/8CXbqsxfcpKlHxcFdRvnp7ZO/2c4qosuSgbyE4l16pjz3/FvDw==" length="11996479"></enclosure>
+    </item>
+    <item>
       <title>Quontiv 1.0.0 (13)</title>
       <sparkle:version>13</sparkle:version>
       <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
@@ -317,6 +347,6 @@ Quontiv 0.1.0 (الإصدار 3)
     <description>Signed Quontiv Mac updates</description>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: dRcX6R/l1zhTt1wDeWSebh6pQp7G7LiYih027SsqLUHEpIumym43DP6WxZh3ukcgeF8uK1DHyVcKMPBXqGvHDQ==
-length: 24784
+edSignature: 7zfuAcWOJn8fGl/GKnI8dv1Cwk2PPNTUCcCJhKK/qUAL1/X/wNUVB2RyFsrDZOtfr5i71qzJ2/cCs97s+r0oCQ==
+length: 27195
 -->
