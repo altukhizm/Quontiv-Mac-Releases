@@ -3,6 +3,40 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <item>
+      <title>Quontiv 1.2.0 (15)</title>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <pubDate>Sun, 27 Dec 2026 13:48:36 +0000</pubDate>
+      <description>&lt;pre&gt;Quontiv 1.2.0 (build 15)
+
+- New: a calendar with appointments, tasks, invoice due dates and quotation expiry dates. See
+  it as upcoming days, a day, a week or a month, and drag an item to another day or time.
+- New: tasks with a date, time, priority, steps, repetition and a reminder on your Mac.
+- New: your upcoming appointments and today&amp;#x27;s tasks appear on the Overview and in the
+  customer&amp;#x27;s record.
+- New: keep your library in iCloud Drive, or move it to another folder, from Settings &amp;gt; Data.
+  Your current library stays where it is until you move it. Open it on one Mac at a time.
+- Improved: if your library folder is missing, for example because a disk is disconnected,
+  Quontiv now tells you instead of starting an empty library.
+- Changed: the template called Simple is now called Lamar. Your documents stay the same.
+- After this update, the library can no longer be opened in version 1.1.0 or earlier.
+
+Quontiv 1.2.0 (الإصدار 15)
+
+- جديد: تقويم يجمع المواعيد والمهام واستحقاق الفواتير وانتهاء عروض الأسعار. اعرضه حسب الأيام
+  القادمة أو اليوم أو الأسبوع أو الشهر، واسحب الموعد أو المهمة إلى يوم أو وقت آخر.
+- جديد: مهام بتاريخ ووقت وأولوية وخطوات وتكرار، مع تذكير على جهازك.
+- جديد: تظهر مواعيدك القادمة ومهام اليوم في صفحة نظرة عامة وفي سجل العميل.
+- جديد: احفظ مكتبتك في iCloud Drive أو انقلها إلى مجلد آخر من الإعدادات &amp;gt; البيانات. تبقى مكتبتك
+  الحالية في مكانها حتى تنقلها. افتحها على جهاز واحد في كل مرة.
+- تحسين: إذا لم يجد Quontiv مجلد مكتبتك، كأن يكون القرص غير موصول، يخبرك بذلك ولا يبدأ مكتبة فارغة.
+- تغيير: قالب &amp;quot;بسيط&amp;quot; أصبح اسمه &amp;quot;لمار&amp;quot;. لا يتغير شيء في مستنداتك.
+- بعد هذا التحديث لا يمكن فتح المكتبة بالإصدار 1.1.0 أو أقدم.
+&lt;/pre&gt;</description>
+      <enclosure url="https://github.com/altukhizm/Quontiv-Mac-Releases/releases/download/v1.2.0-15/Quontiv-1.2.0-15.zip" type="application/octet-stream" sparkle:edSignature="SHUBxjBX+7Vq2zBoCgdc4rD0Etqd5/2F+BWIdbolcxnCB59mMmRHDVGDZtVrY7zY1t1GxR99HD0qu6hQC7ehCg==" length="13046646"></enclosure>
+    </item>
+    <item>
       <title>Quontiv 1.1.0 (14)</title>
       <sparkle:version>14</sparkle:version>
       <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
@@ -347,6 +381,6 @@ Quontiv 0.1.0 (الإصدار 3)
     <description>Signed Quontiv Mac updates</description>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 7zfuAcWOJn8fGl/GKnI8dv1Cwk2PPNTUCcCJhKK/qUAL1/X/wNUVB2RyFsrDZOtfr5i71qzJ2/cCs97s+r0oCQ==
-length: 27195
+edSignature: Db95TDYJX/PRdPxwHPAOLyuFVlTrFron4UHE9lip3P0QwGbCUqovUpPq97+1yplx2S6s5lUQAZbPVyB9lL1DDw==
+length: 30103
 -->
