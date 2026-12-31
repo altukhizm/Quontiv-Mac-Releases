@@ -3,6 +3,38 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <item>
+      <title>Quontiv 1.4.0 (17)</title>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <pubDate>Thu, 31 Dec 2026 01:35:23 +0000</pubDate>
+      <description>&lt;pre&gt;Quontiv 1.4.0 (build 17)
+
+- New: write letters on your own letterhead. Open Templates, choose Letters, then &amp;quot;Add Letterhead…&amp;quot;
+  and pick an A4 PDF file.
+- New: choose where the text goes on the letterhead, and drag the number and the date to their places.
+- New: a letter on a letterhead shows separate pages while you write, with the letterhead on every
+  page, on screen, in the PDF and in print.
+- Improved: text colors in letters are shown as colors, not names.
+- Improved: search fields, menus and buttons line up at the top of every page.
+- Fixed: the editor page could occasionally open blank.
+- After this update, the library can no longer be opened in version 1.3.0 or earlier.
+
+Quontiv 1.4.0 (الإصدار 17)
+
+- جديد: اكتب خطاباتك على ورقك الرسمي. افتح القوالب ثم الخطابات، واختر «إضافة ورق رسمي…» وحدد ملف PDF
+  بمقاس A4.
+- جديد: حدد مكان الكتابة على الورق، واسحب الرقم والتاريخ إلى مكانهما.
+- جديد: يظهر الخطاب على الورق الرسمي صفحات منفصلة أثناء الكتابة، والورق في كل صفحة على الشاشة وفي PDF
+  وعند الطباعة.
+- تحسين: ألوان النص في الخطابات تظهر بألوانها بدل أسمائها.
+- تحسين: حقول البحث والقوائم والأزرار على خط واحد في أعلى كل صفحة.
+- إصلاح: كانت صفحة المحرر تفتح فارغة أحيانًا.
+- بعد هذا التحديث لا يمكن فتح المكتبة بالإصدار 1.3.0 أو أقدم.
+&lt;/pre&gt;</description>
+      <enclosure url="https://github.com/altukhizm/Quontiv-Mac-Releases/releases/download/v1.4.0-17/Quontiv-1.4.0-17.zip" type="application/octet-stream" sparkle:edSignature="CUPErblth5+dB8sKwtghrLnQlmEmI5VP4+SutR4uk+YEYt9ZcimLz/pZ0PP9MwRu1JVlZ1aU915HRUmPUCbvDw==" length="13584902"></enclosure>
+    </item>
+    <item>
       <title>Quontiv 1.3.0 (16)</title>
       <sparkle:version>16</sparkle:version>
       <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
@@ -413,6 +445,6 @@ Quontiv 0.1.0 (الإصدار 3)
     <description>Signed Quontiv Mac updates</description>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ogeOdLGfiVe+8OH9Ia0c7dzT0Kpu+lL3n4YtQZW2es/u+hpz+AbiCkJLtAOGmZ6oflseJy879V4+6GN+q1bMBQ==
-length: 32752
+edSignature: zRpGNVMFgPP+QAOH7v1lbg6gqatoJRFWlontxUuvwvwPf31M1yiVErN5/rXuQq8MSSks4yqsenLle7uPgxRTCQ==
+length: 35092
 -->
