@@ -3,6 +3,38 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <item>
+      <title>Quontiv 1.4.1 (18)</title>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
+      <pubDate>Thu, 31 Dec 2026 11:50:42 +0000</pubDate>
+      <description>&lt;pre&gt;Quontiv 1.4.1 (build 18)
+
+- New: the Lamar template prints the payment plan when the quotation has one.
+  Quotations you already issued keep the page they were sent with. A draft made with the earlier Lamar can
+  switch from Document Appearance: &amp;quot;Use the updated version&amp;quot;.
+- New: the Lamar template can print the project description. It is off by default; turn it on in Document
+  Appearance.
+- Fixed: hiding the payment plan from Document Appearance now works, in every template.
+- Fixed: a section that moves to the next page keeps its heading in the Lamar template.
+- Improved: the customer card no longer shows the tax number section.
+- Fixed: a letter on your own letterhead now stays in the middle of the window when you zoom out.
+- Fixed: a possible cause of the editor page opening blank in rare cases.
+
+Quontiv 1.4.1 (الإصدار 18)
+
+- جديد: قالب «لمار» يطبع جدول الدفعات إذا كان في عرض السعر. العروض الصادرة سابقًا تبقى كما أُرسلت، ويمكنك
+  تحويل المسودة القديمة من «مظهر المستند» ثم «استخدام الإصدار المحدّث».
+- جديد: يمكن لقالب «لمار» أن يطبع وصف المشروع. القسم مقفل افتراضيًا، ويمكنك تفعيله من «مظهر المستند».
+- إصلاح: إخفاء «خطة الدفعات» من «مظهر المستند» يعمل الآن في كل القوالب.
+- إصلاح: القسم الذي ينتقل إلى صفحة ثانية في قالب «لمار» يحتفظ بعنوانه.
+- تحسين: بطاقة العميل لم تعد تعرض قسم الرقم الضريبي.
+- إصلاح: الخطاب على الورق الرسمي يبقى في وسط النافذة عند تصغير العرض.
+- إصلاح: سبب محتمل لفتح صفحة المحرر فارغة في حالات نادرة.
+&lt;/pre&gt;</description>
+      <enclosure url="https://github.com/altukhizm/Quontiv-Mac-Releases/releases/download/v1.4.1-18/Quontiv-1.4.1-18.zip" type="application/octet-stream" sparkle:edSignature="v8B9JBDfwQpE9+4nXflF5t5FMIzISrAQKwIVX3l+MlFwqzMMWrE6Um7AhNBXDKEAMirWnvP+Y0oxE/jkkTuzDQ==" length="13606373"></enclosure>
+    </item>
+    <item>
       <title>Quontiv 1.4.0 (17)</title>
       <sparkle:version>17</sparkle:version>
       <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
@@ -445,6 +477,6 @@ Quontiv 0.1.0 (الإصدار 3)
     <description>Signed Quontiv Mac updates</description>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: zRpGNVMFgPP+QAOH7v1lbg6gqatoJRFWlontxUuvwvwPf31M1yiVErN5/rXuQq8MSSks4yqsenLle7uPgxRTCQ==
-length: 35092
+edSignature: Rjdi0r4rUEIoRQ71CbV9mA6PmKCLw9nI5/8vrzczMTs1m9t5k3YpxA6tpnwzIiDD2yT7HCW9xIarj/2tXQzuDw==
+length: 37694
 -->
